@@ -7,7 +7,15 @@ try{
 const page=await browser.newPage({viewport:{width:1440,height:960}});
 page.setDefaultTimeout(12000);
 const errors=[];page.on('pageerror',e=>errors.push(String(e)));
-await page.goto(process.env.TEST_URL||'http://127.0.0.1:5173');
+const base=process.env.TEST_URL||'http://127.0.0.1:5173';
+for(const [hash,heading] of [['company','Company trends'],['data-sources','Data & sources'],['findings','Research findings'],['compare','Company comparison']]){
+ await page.goto('about:blank');
+ const response=await page.goto(base+'/#'+hash);
+ assert.equal(response.status(),200);
+ await page.getByRole('heading',{level:1,name:heading}).waitFor();
+ await page.reload();
+ await page.getByRole('heading',{level:1,name:heading}).waitFor();
+}
 await page.getByRole('heading',{name:'Company comparison'}).waitFor();
 await fs.mkdir('test-results',{recursive:true});await page.screenshot({path:'test-results/compare-desktop.png'});
 await page.getByLabel('Fiscal year').selectOption('2024');

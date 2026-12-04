@@ -4,6 +4,8 @@
 
 快照截止 **2026-12-03**，覆盖理想 LI、蔚来 NIO、小鹏 XPEV 和 Tesla TSLA 的 2021—2025 完整年度。2020 年只用于收入同比基期。网站和研究报告使用英文。
 
+[打开正式网站](https://ev-financial-analytics.vercel.app/)
+
 ## 立即查看
 
 本机已安装依赖。在当前项目目录运行以下命令，打开 [本地网页](http://127.0.0.1:5173/)。
@@ -18,7 +20,25 @@ make dev
 python3 -m http.server 4173 --bind 127.0.0.1 --directory dist
 ```
 
-静态预览地址为 [127.0.0.1:4173](http://127.0.0.1:4173/)。部署时将 **dist 的内容**上传到静态托管服务。资源使用相对路径，页面使用 hash 导航，服务器无需重写路由。只上传构建目录。当前项目仅在本地运行。
+静态预览地址为 [127.0.0.1:4173](http://127.0.0.1:4173/)。部署时将 **dist 的内容**上传到静态托管服务。资源使用相对路径，页面使用 hash 导航，服务器无需重写路由。只上传构建目录。
+
+## 更新与发布到 Vercel
+
+[正式网站](https://ev-financial-analytics.vercel.app/) · [公开 GitHub 仓库](https://github.com/IV0loooIy/ev-financial-analytics)
+
+项目位于 Vercel Hobby 工作区 iv0loooiys-projects，名称为 ev-financial-analytics。从仓库根目录按锁文件安装依赖，Node 24.x 执行 npm run build，输出目录为 dist。生产构建直接读取已提交的快照。
+
+1. 更新数据时在本地复核年报与 SEC 缓存，必要时执行 `.venv/bin/python -m pipeline.fetch --refresh`，随后运行 `make data excel test build`。
+2. 检查改动，提交并推送 main。当前使用手动发布。
+3. 在干净克隆的根目录，以现有 Vercel 账号执行以下命令。已经链接到该项目的克隆可跳过第一行。
+
+```sh
+pnpm dlx vercel link --project ev-financial-analytics --scope iv0loooiys-projects
+pnpm dlx vercel deploy --prod --scope iv0loooiys-projects
+TEST_URL=https://ev-financial-analytics.vercel.app make browser
+```
+
+浏览器检查需要本地项目依赖和 Chrome。SEC_USER_AGENT 仅供本地获取数据使用。
 
 ## 从干净目录复现
 
