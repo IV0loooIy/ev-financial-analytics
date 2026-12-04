@@ -1,0 +1,18 @@
+{
+  "2022.txt": {
+    "sha256": "ab92d0366341c45b36261de6add634630890d83cadaacc2eafa7b1bca1cde828",
+    "bytes": 1155
+  },
+  "2023.txt": {
+    "sha256": "33ee0bbac551e22669e73a844322151fca18a8f0de68f6ffae8a06fdba10fc26",
+    "bytes": 1160
+  },
+  "2024.txt": {
+    "sha256": "acb85a7e4e6d8b22e8561c9e72dc808d0c23eceaf133591263d7178148dce030",
+    "bytes": 1154
+  },
+  "2025.txt": {
+    "sha256": "a758fda945a38e480c988489b8d4b17f52217d3342717fa3c9838b1557b9dea6",
+    "bytes": 1167
+  }
+}

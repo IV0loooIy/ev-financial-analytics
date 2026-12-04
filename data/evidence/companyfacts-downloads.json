@@ -1,0 +1,26 @@
+[
+  {
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001791706.json",
+    "captured_utc": "2026-12-03T23:14:09+00:00",
+    "sha256": "8c635a346250692032afc7a37e9b7c8c0d69c15019dd51651897a411f649a492",
+    "acquisition": "SEC download"
+  },
+  {
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001736541.json",
+    "captured_utc": "2026-12-03T23:14:10+00:00",
+    "sha256": "5ed91676590137cad0cb974b9a4cd2105dec2f0b482f0cbd897934b145e6e66e",
+    "acquisition": "SEC download"
+  },
+  {
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
+    "captured_utc": "2026-12-03T23:14:13+00:00",
+    "sha256": "c951e0ae2402dd8cf8f39319928adccc4196b997941fe40b0d4d6b8060802db1",
+    "acquisition": "SEC download"
+  },
+  {
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001810997.json",
+    "captured_utc": "2026-12-03T23:14:11+00:00",
+    "sha256": "ce70ccb5ae09483dd25608b2fd009263e4b2fa58225413131d31434963e6c591",
+    "acquisition": "SEC download"
+  }
+]

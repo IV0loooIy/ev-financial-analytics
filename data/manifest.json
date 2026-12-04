@@ -1,0 +1,18 @@
+{
+  "as_of": "2026-12-03",
+  "generated_utc": "2026-12-03T23:28:16+00:00",
+  "inputs": {
+    "data/inputs/LI.csv": "520f2193fee6fb0170dc40422ac827109010666b1cfec395983eed1fc6270f63",
+    "data/inputs/NIO.csv": "5d2fc653537d6fdcded2b6ed99996c7d926f5d9103b698a794551dd03524f50d",
+    "data/inputs/TSLA.csv": "f8c81876b1db964270cab150bded8aaa3c97ff7925d1f4f6cf0cce0b1e62ec0f",
+    "data/inputs/XPEV.csv": "12344fe956677601ff21ac251096551a1c1b29847c68433a178ac46303cfcb49",
+    "data/evidence/LI-candidates.json.gz": "1a86211750760426c442f1ae63d362ac70e5712ee6c5b05fc7a85733ac2bb83a",
+    "data/evidence/NIO-candidates.json.gz": "00a45671cb2e49e01ae025e3f5094ec033f15fbf4503073680477869f8cfb04e",
+    "data/evidence/TSLA-candidates.json.gz": "bf00ebbe0fde365c91688947261dd22293b0b79443d62d3e39460dbcb0d138f2",
+    "data/evidence/XPEV-candidates.json.gz": "65a1fabddf1248d5f55f0b904753ead4b4238cee056a171e720d1ff939f13319"
+  },
+  "candidate_count": 1203,
+  "selected_count": 144,
+  "snapshot_sha256": "7331a88f0c30d4192e887e030ed54ba667ac3f99aa9a0344ac712c42b0d564f8",
+  "local_build_seconds": 0.1084
+}

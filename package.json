@@ -1,0 +1,28 @@
+{
+  "name": "ev-financial-analytics",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "test": "node --experimental-strip-types --test tests/frontend.test.ts",
+    "browser": "node tests/browser.mjs"
+  },
+  "dependencies": {
+    "chart.js": "4.4.9",
+    "exceljs": "4.4.0",
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.8",
+    "@types/react-dom": "19.1.6",
+    "playwright": "1.55.1",
+    "typescript": "5.8.3",
+    "vite": "6.4.1"
+  },
+  "engines": {
+    "node": "24.x"
+  }
+}

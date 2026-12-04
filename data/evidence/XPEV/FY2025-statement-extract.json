@@ -1,0 +1,26 @@
+{
+  "source_url": "https://ir.xiaopeng.com/static-files/36bd2ef0-5b8e-4588-bfec-4ffafa1acf29",
+  "accessed_utc": "2026-12-03T23:08:47.823Z",
+  "format": "Selected PDF text lines returned by web research tool. Original column order and minus-sign parentheses preserved.",
+  "filing_year": 2025,
+  "period_columns": [
+    2023,
+    2024,
+    2025
+  ],
+  "currency": "RMB",
+  "scale": "thousands",
+  "page_numbers_one_based": [
+    190,
+    195
+  ],
+  "excerpt": [
+    "L6697@P189: Total revenues 30,676,067 40,866,309 76,719,742",
+    "L6702@P189: Total cost of sales (30,224,912) (35,020,541) (62,246,823)",
+    "L6703@P189: Gross profit 451,155 5,845,768 14,472,919",
+    "L6711@P189: Loss from operations (10,889,434) (6,658,138) (2,771,402)",
+    "L6721@P189: Net loss (10,375,775) (5,790,264) (1,139,460)",
+    "L6706@P189: Research and development expenses 2(u) (5,276,574) (6,456,734) (9,489,979)",
+    "L6930@P194: Net cash provided by (used in) operating activities 956,164 (2,012,343) 8,258,529"
+  ]
+}

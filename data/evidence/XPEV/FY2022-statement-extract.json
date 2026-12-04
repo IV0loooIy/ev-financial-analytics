@@ -1,0 +1,26 @@
+{
+  "source_url": "https://ir.xiaopeng.com/static-files/7a939e90-fa41-4dff-9746-56798e8338d4",
+  "accessed_utc": "2026-12-03T23:08:47.822Z",
+  "format": "Selected PDF text lines returned by web research tool. Original column order and minus-sign parentheses preserved.",
+  "filing_year": 2022,
+  "period_columns": [
+    2020,
+    2021,
+    2022
+  ],
+  "currency": "RMB",
+  "scale": "thousands",
+  "page_numbers_one_based": [
+    175,
+    180
+  ],
+  "excerpt": [
+    "L5904@P174: Total revenues 5,844,321 20,988,131 26,855,119",
+    "L5908@P174: Total cost of sales (5,578,332) (18,365,576) (23,766,728)",
+    "L5909@P174: Gross profit 265,989 2,622,555 3,088,391",
+    "L5916@P174: Loss from operations (4,293,736) (6,579,405) (8,705,523)",
+    "L5926@P174: Net loss (2,731,985) (4,863,096) (9,138,972)",
+    "L5912@P174: Research and development expenses 2(t) (1,725,906) (4,114,267) (5,214,836)",
+    "L6097@P179: Net cash used in operating activities (139,766) (1,094,591) (8,232,376)"
+  ]
+}

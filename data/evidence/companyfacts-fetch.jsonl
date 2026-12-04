@@ -1,0 +1,16 @@
+{"time": "2026-12-03T23:09:26+00:00", "ticker": "LI", "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001791706.json", "status": "SEC_USER_AGENT missing a configured contact email; network request skipped", "seconds": 0.0001}
+{"time": "2026-12-03T23:09:26+00:00", "ticker": "NIO", "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001736541.json", "status": "SEC_USER_AGENT missing a configured contact email; network request skipped", "seconds": 0.0}
+{"time": "2026-12-03T23:09:26+00:00", "ticker": "XPEV", "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001810997.json", "status": "SEC_USER_AGENT missing a configured contact email; network request skipped", "seconds": 0.0}
+{"time": "2026-12-03T23:09:26+00:00", "ticker": "TSLA", "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json", "status": "SEC_USER_AGENT missing a configured contact email; network request skipped", "seconds": 0.0}
+{"time": "2026-12-03T23:14:09+00:00", "ticker": "LI", "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001791706.json", "status": "<urlopen error [Errno 8] nodename nor servname provided, or not known>", "seconds": 9.0363}
+{"time": "2026-12-03T23:14:09+00:00", "ticker": "LI", "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001791706.json", "status": "SEC download", "seconds": 1.2731}
+{"time": "2026-12-03T23:14:10+00:00", "ticker": "NIO", "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001736541.json", "status": "SEC download", "seconds": 1.2891}
+{"time": "2026-12-03T23:14:11+00:00", "ticker": "XPEV", "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001810997.json", "status": "SEC download", "seconds": 1.2191}
+{"time": "2026-12-03T23:14:13+00:00", "ticker": "TSLA", "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json", "status": "SEC download", "seconds": 1.3656}
+{"time": "2026-12-03T23:14:18+00:00", "ticker": "NIO", "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001736541.json", "status": "<urlopen error [Errno 8] nodename nor servname provided, or not known>", "seconds": 9.0129}
+{"time": "2026-12-03T23:14:18+00:00", "ticker": "XPEV", "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001810997.json", "status": "cached", "seconds": 0.0065}
+{"time": "2026-12-03T23:14:18+00:00", "ticker": "TSLA", "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json", "status": "cached", "seconds": 0.0272}
+{"time": "2026-12-03T23:22:33+00:00", "ticker": "LI", "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001791706.json", "status": "cached", "seconds": 0.0037}
+{"time": "2026-12-03T23:22:33+00:00", "ticker": "NIO", "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001736541.json", "status": "cached", "seconds": 0.0057}
+{"time": "2026-12-03T23:22:33+00:00", "ticker": "XPEV", "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001810997.json", "status": "cached", "seconds": 0.0024}
+{"time": "2026-12-03T23:22:33+00:00", "ticker": "TSLA", "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json", "status": "cached", "seconds": 0.0148}

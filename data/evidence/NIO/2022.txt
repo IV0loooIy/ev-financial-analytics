@@ -1,0 +1,15 @@
+NIO Inc. — Form 20-F
+https://www.sec.gov/Archives/edgar/data/1736541/000110465923051990/nio-20221231x20f.htm
+CIK 0001736541
+Filing date 2023-04-28
+Retrieved (UTC) 2026-12-03T23:07:55.617Z
+Source: EDGAR HTML, rendered view. Seven selected rows. Monetary amounts in thousands.
+Column order: 2020 CNY, 2021 CNY, 2022 CNY, 2022 USD (convenience translation).
+
+L4606: Total revenues  |    | 16,257,933  | ​  | 36,136,423  | ​  | 49,268,561  | ​  | 7,143,270
+L4610: Total cost of sales  |    | (14,384,514)  | ​  | (29,314,990)  | ​  | (44,124,568)  | ​  | (6,397,461)
+L4611: Gross profit  |    | 1,873,419  | ​  | 6,821,433  | ​  | 5,143,993  | ​  | 745,809
+L4613: Research and development  |    | (2,487,770)  | ​  | (4,591,852)  | ​  | (10,836,261)  | ​  | (1,571,110)
+L4617: Loss from operations  |    | (4,607,645)  | ​  | (4,496,303)  | ​  | (15,640,659)  | ​  | (2,267,682)
+L4625: Net loss  |    | (5,304,082)  | ​  | (4,016,949)  | ​  | (14,437,104)  | ​  | (2,093,183)
+L4812: Net cash provided by/(used in)operating activities  |    | 1,950,894  | ​  | 1,966,386  | ​  | (3,866,008)  | ​  | (560,516)

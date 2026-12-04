@@ -1,0 +1,20 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import ExcelJS from 'exceljs';
+import {csvText,exportTable,format,support,sortedRows} from '../web/src/model.ts';
+import {workbook} from '../web/src/export.ts';
+const d=JSON.parse(fs.readFileSync('web/public/snapshot.json','utf8')),r=d.annual.find((r:any)=>r.year===2025&&r.ticker==='NIO');
+test('growth requires the same company and the adjacent revenue observation',()=>assert.deepEqual(support(d,[r],['growth']).map(x=>[x.year,x.metric]),[[2024,'revenue'],[2025,'revenue']]));
+test('money sorting stays within currency',()=>assert.deepEqual(sortedRows(d.annual.filter((r:any)=>r.year===2025),'revenue',true,d.definitions).map(x=>x.ticker),['LI','NIO','XPEV','TSLA']));
+test('numeric CSV, UTF-8 BOM, quotes and missing display',()=>{assert.equal(csvText([['蔚来','a"b',-2,null]]),'\uFEFF"蔚来","a""b","-2",""');assert.equal(format(null,d.definitions.growth,'CNY'),'N/A');assert.equal(exportTable(d,[r],['net_margin'])[1][5],r.net_margin)});
+test('filtered Excel round trip matches SQL and preserves source links, Chinese and ratios',async()=>{const book=new ExcelJS.Workbook();await book.xlsx.load(await workbook(d,[r],['growth','net_margin']));assert.equal(book.worksheets.length,4);const compare=book.worksheets[0];assert.equal(compare.rowCount,2);assert.equal(compare.getCell('F2').value,r.growth);assert.equal(compare.getCell('G2').value,r.net_margin);assert.match(compare.getCell('G2').numFmt,/%/);const facts=book.worksheets[1];assert.equal(facts.rowCount,4);assert.equal(facts.getCell('B2').value,'蔚来');assert.match(facts.getCell('O2').hyperlink,/https:\/\/www.sec.gov/);});
+test('gross margin export includes the matching cost observation and the full export covers every selected fact',async()=>{
+  const gross=support(d,[r],['gross_margin']);
+  assert.deepEqual(gross.map(f=>f.metric).sort(),['cost_of_revenue','gross_profit','revenue']);
+  assert.ok(gross.every(f=>f.ticker===r.ticker && f.year===r.year));
+  const book=new ExcelJS.Workbook();
+  await book.xlsx.load(await workbook(d,d.annual,Object.keys(d.definitions)));
+  assert.equal(book.getWorksheet('Financial facts').rowCount-1,d.facts.length);
+  assert.match(book.getWorksheet('Definitions').lastRow.getCell(1).text,/Static snapshot/);
+});

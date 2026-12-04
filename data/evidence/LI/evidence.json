@@ -1,0 +1,199 @@
+{
+  "ticker": "LI",
+  "verified_cik": "0001791706",
+  "captured_utc": "2026-12-03 23:08:27 UTC",
+  "format": "Numeric extract of audited statement rows and Item 3.A. Currency translation columns retained here for audit only. Source HTML available at indicated URL.",
+  "filing_indices": [
+    "https://www.sec.gov/Archives/edgar/data/1791706/000110465923047986/0001104659-23-047986-index.htm",
+    "https://www.sec.gov/Archives/edgar/data/1791706/000110465926041705/0001104659-26-041705-index.htm"
+  ],
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1791706/000110465923047986/li-20221231x20f.htm",
+      "filing_date": "2023-04-21",
+      "report_end": "2022-12-31",
+      "table": "Audited statements of comprehensive loss and cash flows",
+      "columns": [
+        "2020 RMB",
+        "2021 RMB",
+        "2022 RMB",
+        "2022 USD translation"
+      ],
+      "unit": "thousand",
+      "rows": {
+        "revenue": [
+          9456609,
+          27009779,
+          45286816,
+          6565971
+        ],
+        "cost_of_revenue": [
+          -7907270,
+          -21248325,
+          -36496360,
+          -5291474
+        ],
+        "gross_profit": [
+          1549339,
+          5761454,
+          8790456,
+          1274497
+        ],
+        "operating_income": [
+          -669337,
+          -1017320,
+          -3654877,
+          -529906
+        ],
+        "net_income": [
+          -151657,
+          -321455,
+          -2032348,
+          -294662
+        ],
+        "research_and_development": [
+          -1099857,
+          -3286389,
+          -6780032,
+          -983012
+        ],
+        "operating_cash_flow": [
+          3139804,
+          8340385,
+          7380266,
+          1070038
+        ]
+      }
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1791706/000110465926041705/li-20251231x20f.htm",
+      "filing_date": "2026-04-10",
+      "report_end": "2025-12-31",
+      "table": "Audited statements of comprehensive income and cash flows",
+      "columns": [
+        "2023 RMB",
+        "2024 RMB",
+        "2025 RMB",
+        "2025 USD translation"
+      ],
+      "unit": "thousand",
+      "rows": {
+        "revenue": [
+          123851332,
+          144459946,
+          112312511,
+          16060475
+        ],
+        "cost_of_revenue": [
+          -96354581,
+          -114803808,
+          -91327453,
+          -13059652
+        ],
+        "gross_profit": [
+          27496751,
+          29656138,
+          20985058,
+          3000823
+        ],
+        "operating_income": [
+          7406877,
+          7019114,
+          -521117,
+          -74520
+        ],
+        "net_income": [
+          11809125,
+          8045250,
+          1139428,
+          162935
+        ],
+        "research_and_development": [
+          -10586129,
+          -11071358,
+          -11314949,
+          -1618016
+        ],
+        "operating_cash_flow": [
+          50693521,
+          15933160,
+          -8611397,
+          -1231413
+        ]
+      }
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1791706/000110465926041705/li-20251231x20f.htm",
+      "filing_date": "2026-04-10",
+      "report_end": "2025-12-31",
+      "table": "Item 3.A selected consolidated annual data",
+      "columns": [
+        "2021 RMB",
+        "2022 RMB",
+        "2023 RMB",
+        "2024 RMB",
+        "2025 RMB",
+        "2025 USD translation"
+      ],
+      "unit": "thousand",
+      "rows": {
+        "revenue": [
+          27009779,
+          45286816,
+          123851332,
+          144459946,
+          112312511,
+          16060475
+        ],
+        "cost_of_revenue": [
+          -21248325,
+          -36496360,
+          -96354581,
+          -114803808,
+          -91327453,
+          -13059652
+        ],
+        "gross_profit": [
+          5761454,
+          8790456,
+          27496751,
+          29656138,
+          20985058,
+          3000823
+        ],
+        "operating_income": [
+          -1017320,
+          -3654877,
+          7406877,
+          7019114,
+          -521117,
+          -74520
+        ],
+        "net_income": [
+          -321455,
+          -2032348,
+          11809125,
+          8045250,
+          1139428,
+          162935
+        ],
+        "research_and_development": [
+          -3286389,
+          -6780032,
+          -10586129,
+          -11071358,
+          -11314949,
+          -1618016
+        ],
+        "operating_cash_flow": [
+          8340385,
+          7380266,
+          50693521,
+          15933160,
+          -8611397,
+          -1231413
+        ]
+      }
+    }
+  ]
+}
